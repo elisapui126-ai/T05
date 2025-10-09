@@ -1,0 +1,21 @@
+{
+  "name": "d3-multichart-web",
+  "version": "1.0.0",
+  "description": "A web project to display multiple chart types using D3.js including scatter plot, donut chart, bar chart, and line chart.",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server public",
+    "build": "echo 'Build step can be added here'"
+  },
+  "dependencies": {
+    "d3": "^7.0.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "D3.js",
+    "charts",
+    "data visualization"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
