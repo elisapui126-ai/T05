@@ -1,9 +1,9 @@
 // File paths (relative to index.html)
 const PATHS = {
-  scatter: "../public/Ex5/Ex5_TV_energy.csv",
-  bar55:   "../public/Ex5/Ex5_TV_energy_55inchtv_byScreenType.csv",
-  donut:   "../public/Ex5/Ex5_TV_energy_Allsizes_byScreenType.csv",
-  prices:  "../public/Ex5/Ex5_ARE_Spot_Prices.csv"
+  scatter: "Ex5/Ex5_TV_energy.csv",
+  bar55:   "Ex5/Ex5_TV_energy_55inchtv_byScreenType.csv",
+  donut:   "Ex5/Ex5_TV_energy_Allsizes_byScreenType.csv",
+  prices:  "Ex5/Ex5_ARE_Spot_Prices.csv"
 };
 
 // Load all datasets, then draw charts in the 2×2 layout
