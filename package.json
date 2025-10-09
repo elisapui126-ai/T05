@@ -4,7 +4,7 @@
   "description": "A web project to display multiple chart types using D3.js including scatter plot, donut chart, bar chart, and line chart.",
   "main": "index.js",
   "scripts": {
-    "start": "live-server",
+    "start": "live-server T05",
     "build": "echo 'Build step can be added here'"
   },
   "dependencies": {
